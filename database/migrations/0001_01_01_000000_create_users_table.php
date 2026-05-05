@@ -17,6 +17,10 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
+<<<<<<< HEAD
+=======
+            $table->string('role')->default('siswa'); // Tambahkan baris ini
+>>>>>>> e31cd34d6f0d542d08967ee8e9143ea2d9a2852a
             $table->rememberToken();
             $table->timestamps();
         });

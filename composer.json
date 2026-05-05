@@ -7,13 +7,21 @@
     "license": "MIT",
     "require": {
         "php": "^8.2",
+<<<<<<< HEAD
+=======
+        "barryvdh/laravel-dompdf": "^3.1",
+>>>>>>> e31cd34d6f0d542d08967ee8e9143ea2d9a2852a
         "laravel/framework": "^12.0",
         "laravel/tinker": "^2.10.1"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
         "laravel/pail": "^1.2.2",
+<<<<<<< HEAD
         "laravel/pint": "^1.24",
+=======
+        "laravel/pint": "^1.13",
+>>>>>>> e31cd34d6f0d542d08967ee8e9143ea2d9a2852a
         "laravel/sail": "^1.41",
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.6",
@@ -49,7 +57,11 @@
         ],
         "dev": [
             "Composer\\Config::disableProcessTimeout",
+<<<<<<< HEAD
             "npx concurrently -c \"#93c5fd,#c4b5fd,#fb7185,#fdba74\" \"php artisan serve\" \"php artisan queue:listen --tries=1\" \"php artisan pail --timeout=0\" \"npm run dev\" --names=server,queue,logs,vite --kill-others"
+=======
+            "npx concurrently -c \"#93c5fd,#c4b5fd,#fb7185,#fdba74\" \"php artisan serve\" \"php artisan queue:listen --tries=1\" \"php artisan pail --timeout=0\" \"npm run dev\" --names=server,queue,logs,vite"
+>>>>>>> e31cd34d6f0d542d08967ee8e9143ea2d9a2852a
         ],
         "test": [
             "@php artisan config:clear --ansi",
